@@ -1,0 +1,11 @@
+c Istanza uncapacitata: 4 nodi, diamante semplice
+c Supply +10 su nodo 1, domanda -10 su nodo 4
+c Ottimo atteso: 30 (10 unita' su cammino 1->2->3->4 di costo 3)
+p min 4 5
+n 1 10
+n 4 -10
+a 1 2 1
+a 1 3 2
+a 2 3 1
+a 2 4 3
+a 3 4 1

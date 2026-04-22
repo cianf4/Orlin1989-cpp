@@ -1,0 +1,16 @@
+c Istanza multi-sorgente / multi-pozzo (uncapacitata)
+c Due sorgenti (1, 2) con supply +5 ciascuna
+c Due pozzi (4, 5) con domanda -5 ciascuno
+c Nodo 3 = transito; gli archi diretti 1->4 e 2->5 sono costosi (10)
+c Ottimo atteso: 5*(1+1) + 5*(1+2) = 10 + 15 = 25
+p min 5 6
+n 1 5
+n 2 5
+n 4 -5
+n 5 -5
+a 1 3 1
+a 2 3 1
+a 3 4 1
+a 3 5 2
+a 1 4 10
+a 2 5 10

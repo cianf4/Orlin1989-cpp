@@ -1,0 +1,6 @@
+N,D,TIME (RHS UNCAP),TIME (RHS CAP),SLOWDOWN RHS,TIME (ORL UNCAP),TIME (ORL CAP),SLOWDOWN ORL
+10,2,< 1 us,1.17 ms,,< 1 us,333.7 us,
+20,2,< 1 us,1.83 ms,,< 1 us,710.3 us,
+40,2,835.6 us,16.74 ms,x20.04,< 1 us,8.68 ms,
+80,2,667.5 us,77.46 ms,x116.03,999.8 us,56.33 ms,x56.34
+160,4,10.63 ms,3.51 s,x330.34,7.18 ms,2.25 s,x312.56

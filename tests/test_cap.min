@@ -1,0 +1,12 @@
+c Istanza capacitata: la capacita' stretta forza lo split del flusso
+c Sintassi arco cap: a from to low cap cost
+c Percorso 1->2->4 (costo 3) ha capacita' 6 sull'arco 1-2
+c Percorso 1->3->4 (costo 5) assorbe le 4 unita' rimanenti
+c Ottimo atteso: 6*3 + 4*5 = 38
+p min 4 4
+n 1 10
+n 4 -10
+a 1 2 0 6 1
+a 1 3 0 10 4
+a 2 4 0 10 2
+a 3 4 0 10 1

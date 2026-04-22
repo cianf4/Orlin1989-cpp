@@ -1,0 +1,50 @@
+# Build
+build/
+build-*/
+cmake-build-*/
+
+# Tests
+tests/*/
+
+# Results
+results/backup/
+
+# Docs
+docs/*
+!docs/orlin_1989.pdf
+
+# Executables & object files
+*.exe
+*.out
+*.o
+*.obj
+
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.egg-info/
+.venv/
+.env
+tools/legacy/
+
+# IDE & editor
+.vscode/
+.idea/
+*.sublime-*
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Agent files
+.agent/
+.claude/
+.aim/
+CLAUDE.md
+GEMINI.md
+QWEN.md
